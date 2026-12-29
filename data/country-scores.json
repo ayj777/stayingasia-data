@@ -1,7 +1,7 @@
 {
   "site": "https://stayingasia.com",
   "dataset": "ease of staying and quality of life scores",
-  "generated": "2026-10-23",
+  "generated": "2026-12-29",
   "license": "CC BY 4.0, attribution to StayingAsia",
   "note": "score is ease of staying. quality_of_life is a separate scale, not comparable to score.",
   "count": 21,

@@ -9,7 +9,7 @@ Everything here is generated from the same records the site publishes, at build 
 | File | What it holds | Source of truth |
 |---|---|---|
 | `data/entry-rules-by-passport.json` | Entry rules for 21 Asian destinations, keyed by passport. Category, days on entry, extension, note, and the instrument that grants each rule. | Each destination's own published list or gazette |
-| `data/long-stay-routes.json` | 113 long stay routes: country, route family, authority, last verified date, official page | Programme records on the site |
+| `data/long-stay-routes.json` | 114 long stay routes: country, route family, authority, last verified date, official page | Programme records on the site |
 | `data/country-scores.json` | Two scores per country: ease of staying (`score`) and quality of life (`quality_of_life`), plus the component scores | Editorial scoring with published weights |
 
 ## Notes on the numbers

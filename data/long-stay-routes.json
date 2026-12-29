@@ -1,9 +1,9 @@
 {
   "site": "https://stayingasia.com",
   "dataset": "long stay routes",
-  "generated": "2026-10-23",
+  "generated": "2026-12-29",
   "license": "CC BY 4.0, attribution to StayingAsia",
-  "count": 113,
+  "count": 114,
   "programmes": [
     {
       "slug": "armenia-citizenship",
@@ -24,8 +24,8 @@
       "country": "armenia",
       "route_family": "business",
       "authority": "Migration and Citizenship Service, Ministry of Internal Affairs",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
+      "verified": "2026-11-06",
+      "next_review": "2027-02-06",
       "official_page": "https://migration.mia.gov.am/en/acquiring-permanent-residence-status",
       "page": "https://stayingasia.com/programmes/armenia-permanent-residence/"
     },
@@ -120,8 +120,8 @@
       "country": "cambodia",
       "route_family": "business",
       "authority": "General Department of Immigration, Ministry of Interior",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
+      "verified": "2026-11-05",
+      "next_review": "2027-02-05",
       "official_page": "https://www.evisa.gov.kh/information/visa_type/4",
       "page": "https://stayingasia.com/programmes/cambodia-ordinary-visa-e/"
     },
@@ -300,8 +300,8 @@
       "country": "india",
       "route_family": "business",
       "authority": "Ministry of Home Affairs, Indian Visa Online portal",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
+      "verified": "2026-11-05",
+      "next_review": "2027-02-05",
       "official_page": "https://indianvisaonline.gov.in/evisa/",
       "page": "https://stayingasia.com/programmes/india-e-business-visa/"
     },
@@ -343,15 +343,63 @@
     },
     {
       "slug": "indonesia-kitap",
-      "title": "Izin Tinggal Tetap (KITAP)",
+      "title": "Permanent Residence Permit (KITAP)",
       "common_name": "Indonesia permanent residence",
       "country": "indonesia",
       "route_family": "permanent",
       "authority": "Directorate General of Immigration",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
-      "official_page": "https://www.imigrasi.go.id/wna/izin-tinggal-keimigrasian/izin-tinggal-terbatas-menjadi-izin-tinggal-tetap",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
+      "official_page": "https://www.imigrasi.go.id/id/saat-berada-di-indonesia?alih-status-izin-tinggal",
       "page": "https://stayingasia.com/programmes/indonesia-kitap/"
+    },
+    {
+      "slug": "indonesia-e33g-remote-worker",
+      "title": "Remote Worker Second Home Visa (E33G)",
+      "common_name": "Indonesia digital nomad visa",
+      "country": "indonesia",
+      "route_family": "remote-work",
+      "authority": "Directorate General of Immigration, Ministry of Immigration and Corrections",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
+      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G",
+      "page": "https://stayingasia.com/programmes/indonesia-e33g-remote-worker/"
+    },
+    {
+      "slug": "indonesia-e33-second-home",
+      "title": "Second Home Visa (E33)",
+      "common_name": "Indonesia Second Home Visa",
+      "country": "indonesia",
+      "route_family": "investment",
+      "authority": "Directorate General of Immigration",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
+      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33",
+      "page": "https://stayingasia.com/programmes/indonesia-e33-second-home/"
+    },
+    {
+      "slug": "indonesia-e33e-silver-hair",
+      "title": "Silver Hair Second Home Visa, Five Years (E33E)",
+      "common_name": "Indonesia Silver Hair visa",
+      "country": "indonesia",
+      "route_family": "retirement",
+      "authority": "Directorate General of Immigration",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
+      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33E",
+      "page": "https://stayingasia.com/programmes/indonesia-e33e-silver-hair/"
+    },
+    {
+      "slug": "indonesia-e33f-retirement",
+      "title": "Silver Hair Second Home Visa, One Year (E33F)",
+      "common_name": "Indonesia retirement visa",
+      "country": "indonesia",
+      "route_family": "retirement",
+      "authority": "Directorate General of Immigration",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
+      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33F",
+      "page": "https://stayingasia.com/programmes/indonesia-e33f-retirement/"
     },
     {
       "slug": "indonesia-e28a-investor",
@@ -360,58 +408,10 @@
       "country": "indonesia",
       "route_family": "investment",
       "authority": "Directorate General of Immigration",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
+      "verified": "2026-12-29",
+      "next_review": "2027-03-29",
       "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E28A",
       "page": "https://stayingasia.com/programmes/indonesia-e28a-investor/"
-    },
-    {
-      "slug": "indonesia-e33-second-home",
-      "title": "Visa Rumah Kedua (E33)",
-      "common_name": "Indonesia Second Home Visa",
-      "country": "indonesia",
-      "route_family": "investment",
-      "authority": "Directorate General of Immigration",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
-      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33",
-      "page": "https://stayingasia.com/programmes/indonesia-e33-second-home/"
-    },
-    {
-      "slug": "indonesia-e33f-retirement",
-      "title": "Visa Rumah Kedua Lansia untuk 1 Tahun (E33F)",
-      "common_name": "Indonesia retirement visa",
-      "country": "indonesia",
-      "route_family": "retirement",
-      "authority": "Directorate General of Immigration",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
-      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33F",
-      "page": "https://stayingasia.com/programmes/indonesia-e33f-retirement/"
-    },
-    {
-      "slug": "indonesia-e33e-silver-hair",
-      "title": "Visa Rumah Kedua Lansia untuk 5 Tahun (E33E)",
-      "common_name": "Indonesia Silver Hair visa",
-      "country": "indonesia",
-      "route_family": "retirement",
-      "authority": "Directorate General of Immigration",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
-      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33E",
-      "page": "https://stayingasia.com/programmes/indonesia-e33e-silver-hair/"
-    },
-    {
-      "slug": "indonesia-e33g-remote-worker",
-      "title": "Visa Rumah Kedua Pekerja Jarak Jauh (E33G)",
-      "common_name": "Indonesia digital nomad visa",
-      "country": "indonesia",
-      "route_family": "remote-work",
-      "authority": "Directorate General of Immigration, Ministry of Immigration and Corrections",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
-      "official_page": "https://www.imigrasi.go.id/wna/daftar-visa-indonesia/E33G",
-      "page": "https://stayingasia.com/programmes/indonesia-e33g-remote-worker/"
     },
     {
       "slug": "japan-business-manager",
@@ -600,8 +600,8 @@
       "country": "malaysia",
       "route_family": "remote-work",
       "authority": "Malaysia Digital Economy Corporation, with the pass issued by Immigration as a Professional Visit Pass",
-      "verified": "2026-10-22",
-      "next_review": "2027-01-22",
+      "verified": "2026-12-07",
+      "next_review": "2027-03-07",
       "official_page": "https://mdec.my/derantau",
       "page": "https://stayingasia.com/programmes/malaysia-de-rantau/"
     },
@@ -1242,6 +1242,18 @@
       "page": "https://stayingasia.com/programmes/turkey-work-permit/"
     },
     {
+      "slug": "uae-property-investor-visa",
+      "title": "Two Year Property Investor Residence Visa",
+      "common_name": "Dubai property owner visa, two year investor visa",
+      "country": "uae",
+      "route_family": "investment",
+      "authority": "Dubai Land Department, Taskeen service centres, with GDRFA Dubai for the residency",
+      "verified": "2026-11-05",
+      "next_review": "2027-02-05",
+      "official_page": null,
+      "page": "https://stayingasia.com/programmes/uae-property-investor-visa/"
+    },
+    {
       "slug": "uae-employment-visa",
       "title": "UAE Employment Residence Visa",
       "common_name": "UAE work visa",
@@ -1262,7 +1274,7 @@
       "authority": "ICP federally, GDRFA Dubai and Dubai Land Department in Dubai, TAMM and Abu Dhabi Residents Office in Abu Dhabi",
       "verified": "2026-10-22",
       "next_review": "2027-01-22",
-      "official_page": "https://dubailand.gov.ae/en/eservices/request-for-golden-visa-investor/",
+      "official_page": "https://gdrfad.gov.ae/en/services/8ea80da4-f43e-11eb-0320-0050569629e8",
       "page": "https://stayingasia.com/programmes/uae-golden-visa-investor/"
     },
     {

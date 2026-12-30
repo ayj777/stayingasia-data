@@ -1467,7 +1467,7 @@
     {
       "key": "malaysia",
       "label": "Malaysia",
-      "checked": "2026-10-23",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "my-immi",
@@ -1478,6 +1478,11 @@
           "key": "my-evisa",
           "url": "https://malaysiavisa.imi.gov.my/",
           "label": "Malaysia eVISA portal"
+        },
+        {
+          "key": "my-hc-india",
+          "url": "https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigner",
+          "label": "High Commission of Malaysia in New Delhi, entry requirements"
         }
       ],
       "fallback": {
@@ -1814,11 +1819,11 @@
           "passportCode": "is"
         },
         "India": {
-          "category": "exempt",
-          "label": "Visa free, temporary",
-          "days": 30,
+          "category": "visa-required",
+          "label": "Visa required",
+          "days": null,
           "extension": null,
-          "note": "Visa exempt until 31 December 2026. After that date a visa is required again unless the exemption is extended.",
+          "note": "Visa exempt until 31 December 2026. From 1 January 2027, Indian nationals must obtain a visa before entering Malaysia.",
           "sourceKey": "my-immi",
           "passportCode": "in"
         },
@@ -7075,13 +7080,18 @@
     {
       "key": "china",
       "label": "China",
-      "checked": "2026-10-25",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "cn-nia",
           "url": "https://en.nia.gov.cn/n147418/n147463/c183390/content.html",
           "label": "National Immigration Administration, countries covered by unilateral visa exemption",
           "note": "Compiled from Ministry of Foreign Affairs releases, as of 17 February 2026"
+        },
+        {
+          "key": "cn-nia-2026-extension",
+          "url": "https://www.nia.gov.cn/n741440/n741577/c1829757/content.html",
+          "label": "NIA, unilateral visa exemption extended to 31 December 2028"
         },
         {
           "key": "cn-mutual",
@@ -7117,8 +7127,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ad"
         },
         "Antigua & Barbuda": {
@@ -7135,8 +7145,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ar"
         },
         "Armenia": {
@@ -7153,8 +7163,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "au"
         },
         "Austria": {
@@ -7162,8 +7172,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "at"
         },
         "Bahamas": {
@@ -7180,8 +7190,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "bh"
         },
         "Barbados": {
@@ -7207,8 +7217,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "be"
         },
         "Bosnia & Herzegovina": {
@@ -7225,8 +7235,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "br"
         },
         "Brunei": {
@@ -7234,8 +7244,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "bn"
         },
         "Bulgaria": {
@@ -7243,8 +7253,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "bg"
         },
         "Canada": {
@@ -7252,8 +7262,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ca"
         },
         "Chile": {
@@ -7261,8 +7271,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "cl"
         },
         "Croatia": {
@@ -7270,8 +7280,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "hr"
         },
         "Cyprus": {
@@ -7279,8 +7289,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "cy"
         },
         "Denmark": {
@@ -7288,8 +7298,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "dk"
         },
         "Dominica": {
@@ -7315,8 +7325,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ee"
         },
         "Fiji": {
@@ -7333,8 +7343,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "fi"
         },
         "France": {
@@ -7342,8 +7352,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "fr"
         },
         "Georgia": {
@@ -7360,8 +7370,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "de"
         },
         "Greece": {
@@ -7369,8 +7379,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "gr"
         },
         "Grenada": {
@@ -7387,8 +7397,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "hu"
         },
         "Iceland": {
@@ -7396,8 +7406,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "is"
         },
         "Ireland": {
@@ -7405,8 +7415,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ie"
         },
         "Italy": {
@@ -7414,8 +7424,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "it"
         },
         "Japan": {
@@ -7423,8 +7433,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "jp"
         },
         "Kazakhstan": {
@@ -7441,8 +7451,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "kw"
         },
         "Latvia": {
@@ -7450,8 +7460,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "lv"
         },
         "Liechtenstein": {
@@ -7459,8 +7469,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "li"
         },
         "Luxembourg": {
@@ -7468,8 +7478,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "lu"
         },
         "Malaysia": {
@@ -7495,8 +7505,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "mt"
         },
         "Mauritius": {
@@ -7513,8 +7523,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "mc"
         },
         "Montenegro": {
@@ -7522,8 +7532,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "me"
         },
         "Netherlands": {
@@ -7531,8 +7541,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "nl"
         },
         "New Zealand": {
@@ -7540,8 +7550,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "nz"
         },
         "North Macedonia": {
@@ -7549,8 +7559,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "mk"
         },
         "Norway": {
@@ -7558,8 +7568,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "no"
         },
         "Oman": {
@@ -7567,8 +7577,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "om"
         },
         "Peru": {
@@ -7576,8 +7586,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "pe"
         },
         "Poland": {
@@ -7585,8 +7595,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "pl"
         },
         "Portugal": {
@@ -7594,8 +7604,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "pt"
         },
         "Qatar": {
@@ -7612,8 +7622,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ro"
         },
         "Russia": {
@@ -7639,8 +7649,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "sa"
         },
         "Serbia": {
@@ -7675,8 +7685,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "sk"
         },
         "Slovenia": {
@@ -7684,8 +7694,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "si"
         },
         "South Korea": {
@@ -7693,8 +7703,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "kr"
         },
         "Spain": {
@@ -7702,8 +7712,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "es"
         },
         "Suriname": {
@@ -7720,8 +7730,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "se"
         },
         "Switzerland": {
@@ -7729,8 +7739,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "ch"
         },
         "Thailand": {
@@ -7765,8 +7775,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "gb"
         },
         "Uruguay": {
@@ -7774,8 +7784,8 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2026, so confirm before booking for a later date.",
-          "sourceKey": "cn-nia",
+          "note": "Thirty days for business, tourism, visiting relatives or transit. The stay counts from 00:00 the day after entry. The unilateral scheme is extended in tranches and currently runs to 31 December 2028, so confirm before booking for a later date.",
+          "sourceKey": "cn-nia-2026-extension",
           "passportCode": "uy"
         }
       }
@@ -7843,18 +7853,28 @@
     {
       "key": "south-korea",
       "label": "South Korea",
-      "checked": "2026-10-25",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "kr-hikorea",
           "url": "https://www.hikorea.go.kr/info/InfoDatail.pt?CAT_SEQ=161&PARENT_ID=135",
           "label": "HiKorea, visa free entry for foreigners",
-          "note": "Page last updated 30 December 2024; K-ETA exemption extended to 31 December 2026"
+          "note": "Page last updated 30 December 2024; K-ETA exemption extended to 31 December 2027"
         },
         {
           "key": "kr-keta",
-          "url": "https://www.k-eta.go.kr/portal/board/viewboarddetail.do?bbsSn=299707&locale=EN",
-          "label": "K-ETA, notice on extension of temporary exemption"
+          "url": "https://www.mofa.go.kr/ca-en/brd/m_5231/view.do?seq=761822",
+          "label": "ROK Embassy in Canada, K-ETA exemption to 31 December 2027"
+        },
+        {
+          "key": "kr-cn-group",
+          "url": "https://www.mofa.go.kr/cn-qingdao-ko/brd/m_24477/view.do?seq=1357062",
+          "label": "ROK Consulate General in Qingdao, Chinese tour group extension"
+        },
+        {
+          "key": "kr-korea-kr-groups",
+          "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148977474",
+          "label": "MCST via korea.kr, tour group visa-free entry to December 2027"
         }
       ],
       "fallback": {
@@ -7871,7 +7891,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "al"
         },
@@ -7880,7 +7900,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ad"
         },
@@ -7889,7 +7909,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ag"
         },
@@ -7898,7 +7918,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ar"
         },
@@ -7907,7 +7927,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "au"
         },
@@ -7916,7 +7936,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "at"
         },
@@ -7925,7 +7945,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bs"
         },
@@ -7934,7 +7954,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bh"
         },
@@ -7943,7 +7963,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bb"
         },
@@ -7952,7 +7972,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "be"
         },
@@ -7961,7 +7981,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ba"
         },
@@ -7970,7 +7990,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bw"
         },
@@ -7979,7 +7999,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "br"
         },
@@ -7988,7 +8008,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bn"
         },
@@ -7997,7 +8017,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "bg"
         },
@@ -8006,7 +8026,7 @@
           "label": "Visa free, 6 months",
           "days": 180,
           "extension": null,
-          "note": "No visa for tourism for six months. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for six months. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ca"
         },
@@ -8015,7 +8035,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "cl"
         },
@@ -8024,8 +8044,8 @@
           "label": "Visa free, 15 days in a tour group",
           "days": 15,
           "extension": null,
-          "note": "Chinese citizens may enter without a visa for up to 15 days as part of a tour group of three or more, with a representative of a tour operator registered in both countries. Runs 29 September 2025 to 31 December 2026. Individual travellers still need a visa.",
-          "sourceKey": "kr-hikorea",
+          "note": "Chinese citizens may enter without a visa for up to 15 days as part of a tour group of three or more, with a representative of a tour operator registered in both countries. Runs 29 September 2025 to 31 December 2027. Individual travellers still need a visa.",
+          "sourceKey": "kr-cn-group",
           "passportCode": "cn"
         },
         "Colombia": {
@@ -8033,7 +8053,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "co"
         },
@@ -8042,7 +8062,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "cr"
         },
@@ -8051,7 +8071,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "hr"
         },
@@ -8060,7 +8080,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "cy"
         },
@@ -8069,7 +8089,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "cz"
         },
@@ -8078,7 +8098,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "dk"
         },
@@ -8087,7 +8107,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "dm"
         },
@@ -8096,7 +8116,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "do"
         },
@@ -8105,7 +8125,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ec"
         },
@@ -8114,7 +8134,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sv"
         },
@@ -8123,7 +8143,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ee"
         },
@@ -8132,7 +8152,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sz"
         },
@@ -8141,7 +8161,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "fj"
         },
@@ -8150,7 +8170,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "fi"
         },
@@ -8159,7 +8179,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "fr"
         },
@@ -8168,7 +8188,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "de"
         },
@@ -8177,7 +8197,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gr"
         },
@@ -8186,7 +8206,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gd"
         },
@@ -8195,7 +8215,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gu"
         },
@@ -8204,7 +8224,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gt"
         },
@@ -8213,7 +8233,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gy"
         },
@@ -8222,7 +8242,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ht"
         },
@@ -8231,7 +8251,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "hn"
         },
@@ -8240,7 +8260,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "hk"
         },
@@ -8249,7 +8269,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "hu"
         },
@@ -8258,7 +8278,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "is"
         },
@@ -8267,7 +8287,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ie"
         },
@@ -8276,7 +8296,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "il"
         },
@@ -8285,7 +8305,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "it"
         },
@@ -8294,7 +8314,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "jm"
         },
@@ -8303,7 +8323,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "jp"
         },
@@ -8312,7 +8332,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "kz"
         },
@@ -8321,7 +8341,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ki"
         },
@@ -8330,7 +8350,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "kw"
         },
@@ -8339,7 +8359,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "lv"
         },
@@ -8348,7 +8368,7 @@
           "label": "Visa free, 60 days",
           "days": 60,
           "extension": null,
-          "note": "No visa for tourism for 60 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 60 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ls"
         },
@@ -8357,7 +8377,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "lt"
         },
@@ -8366,7 +8386,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "lu"
         },
@@ -8375,7 +8395,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mo"
         },
@@ -8384,7 +8404,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "my"
         },
@@ -8393,7 +8413,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mt"
         },
@@ -8402,7 +8422,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mh"
         },
@@ -8411,7 +8431,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mu"
         },
@@ -8420,7 +8440,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mx"
         },
@@ -8429,7 +8449,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "fm"
         },
@@ -8438,7 +8458,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "mc"
         },
@@ -8447,7 +8467,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "me"
         },
@@ -8456,7 +8476,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ma"
         },
@@ -8465,7 +8485,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "nr"
         },
@@ -8474,7 +8494,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "nl"
         },
@@ -8483,7 +8503,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "nc"
         },
@@ -8492,7 +8512,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "nz"
         },
@@ -8501,7 +8521,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ni"
         },
@@ -8510,7 +8530,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "no"
         },
@@ -8519,7 +8539,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "om"
         },
@@ -8528,7 +8548,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "pw"
         },
@@ -8537,7 +8557,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "pa"
         },
@@ -8546,7 +8566,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "py"
         },
@@ -8555,7 +8575,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "pe"
         },
@@ -8564,7 +8584,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "pl"
         },
@@ -8573,7 +8593,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "pt"
         },
@@ -8582,7 +8602,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "qa"
         },
@@ -8591,7 +8611,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ro"
         },
@@ -8600,7 +8620,7 @@
           "label": "Visa free, 60 days",
           "days": 60,
           "extension": null,
-          "note": "No visa for tourism for 60 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 60 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ru"
         },
@@ -8609,7 +8629,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ws"
         },
@@ -8618,7 +8638,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sm"
         },
@@ -8627,7 +8647,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sa"
         },
@@ -8636,7 +8656,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "rs"
         },
@@ -8645,7 +8665,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sc"
         },
@@ -8654,7 +8674,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sg"
         },
@@ -8663,7 +8683,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sk"
         },
@@ -8672,7 +8692,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "si"
         },
@@ -8681,7 +8701,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sb"
         },
@@ -8690,7 +8710,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "za"
         },
@@ -8699,7 +8719,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "es"
         },
@@ -8708,7 +8728,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "kn"
         },
@@ -8717,7 +8737,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "lc"
         },
@@ -8726,7 +8746,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "vc"
         },
@@ -8735,7 +8755,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "sr"
         },
@@ -8744,7 +8764,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "se"
         },
@@ -8753,7 +8773,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ch"
         },
@@ -8762,7 +8782,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "tw"
         },
@@ -8771,7 +8791,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "th"
         },
@@ -8780,7 +8800,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "to"
         },
@@ -8789,7 +8809,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "tt"
         },
@@ -8798,7 +8818,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "tn"
         },
@@ -8807,7 +8827,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "tr"
         },
@@ -8816,7 +8836,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "tv"
         },
@@ -8825,7 +8845,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ae"
         },
@@ -8834,7 +8854,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "gb"
         },
@@ -8843,7 +8863,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "us"
         },
@@ -8852,7 +8872,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "uy"
         },
@@ -8861,7 +8881,7 @@
           "label": "Visa free, 30 days",
           "days": 30,
           "extension": null,
-          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 30 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "va"
         },
@@ -8870,7 +8890,7 @@
           "label": "Visa free, 90 days",
           "days": 90,
           "extension": null,
-          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2026.",
+          "note": "No visa for tourism for 90 days. A K-ETA is required before boarding unless your nationality is on the temporary exemption list, which runs to 31 December 2027.",
           "sourceKey": "kr-hikorea",
           "passportCode": "ve"
         }

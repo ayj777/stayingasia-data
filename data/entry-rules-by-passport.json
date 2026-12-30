@@ -5023,7 +5023,7 @@
     {
       "key": "taiwan",
       "label": "Taiwan",
-      "checked": "2026-10-23",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "tw-boca",
@@ -5424,7 +5424,7 @@
           "label": "Visa exemption, 14 days",
           "days": 14,
           "extension": null,
-          "note": "Fourteen days visa free. The Thailand, Brunei and Philippines exemptions run until 31 July 2027, so this is a trial programme rather than settled policy.",
+          "note": "Omani nationals can enter Taiwan visa free for up to fourteen days. The stay starts the day after arrival and cannot be extended. If you plan to stay longer than fourteen days, you may apply for an eVisa.",
           "sourceKey": "tw-boca",
           "passportCode": "om"
         },
@@ -8899,7 +8899,7 @@
     {
       "key": "cambodia",
       "label": "Cambodia",
-      "checked": "2026-10-30",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "kh-gdi",
@@ -8912,6 +8912,17 @@
           "url": "https://www.evisa.gov.kh/",
           "label": "Cambodia e-Visa, official portal",
           "note": "Holds the eligibility list, the fee and the single entry condition. The site sits behind a bot challenge, so the list itself could not be read on 30 October 2026."
+        },
+        {
+          "key": "kh-exempt",
+          "url": "https://recberlin.mfaic.gov.kh/en-us/visa-exemption",
+          "label": "Royal Embassy of Cambodia in Berlin, visa exemption list",
+          "note": "List dated 25 September 2026. Ordinary passports: 30 days for Indonesia, Laos, Malaysia, the Philippines, Singapore and Vietnam; 14 days for Brunei, Myanmar and Thailand. Timor-Leste ordinary passports are not exempt."
+        },
+        {
+          "key": "asean-tl",
+          "url": "https://asean.org/forging-a-new-era-timor-leste-admitted-into-asean/",
+          "label": "ASEAN, Timor-Leste admitted into ASEAN"
         }
       ],
       "fallback": {
@@ -8925,11 +8936,11 @@
       "byPassport": {
         "Brunei": {
           "category": "exempt",
-          "label": "ASEAN visa exemption, 30 days",
-          "days": 30,
+          "label": "ASEAN visa exemption, 14 days",
+          "days": 14,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to fourteen days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "bn"
         },
         "Indonesia": {
@@ -8937,8 +8948,8 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "id"
         },
         "Laos": {
@@ -8946,8 +8957,8 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "la"
         },
         "Malaysia": {
@@ -8955,17 +8966,17 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "my"
         },
         "Myanmar (Burma)": {
           "category": "exempt",
-          "label": "ASEAN visa exemption, 30 days",
-          "days": 30,
+          "label": "ASEAN visa exemption, 14 days",
+          "days": 14,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to fourteen days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "mm"
         },
         "Philippines": {
@@ -8973,8 +8984,8 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "ph"
         },
         "Singapore": {
@@ -8982,26 +8993,26 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "sg"
         },
         "Thailand": {
           "category": "exempt",
-          "label": "ASEAN visa exemption, 30 days",
-          "days": 30,
+          "label": "ASEAN visa exemption, 14 days",
+          "days": 14,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to fourteen days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "th"
         },
         "Timor-Leste": {
-          "category": "exempt",
-          "label": "ASEAN visa exemption, 30 days",
+          "category": "evisa",
+          "label": "e-Visa or visa on arrival",
           "days": 30,
-          "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "extension": "Ordinary class extends inside the country. Tourist class does not.",
+          "note": "Timor-Leste is now an ASEAN member, but Cambodia exempts only Timorese diplomatic and official passports; ordinary passport holders need a visa.",
+          "sourceKey": "kh-exempt",
           "passportCode": "tl"
         },
         "Vietnam": {
@@ -9009,8 +9020,8 @@
           "label": "ASEAN visa exemption, 30 days",
           "days": 30,
           "extension": null,
-          "note": "Thirty days with no visa and no fee, granted at the checkpoint. It is stamped, not printed, and the officer writes the number of days. This band covers the other nine ASEAN members plus Timor-Leste.",
-          "sourceKey": "kh-gdi",
+          "note": "Up to thirty days without a visa for ordinary passport holders.",
+          "sourceKey": "kh-exempt",
           "passportCode": "vn"
         }
       }
@@ -9018,7 +9029,7 @@
     {
       "key": "nepal",
       "label": "Nepal",
-      "checked": "2026-10-30",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "np-doi",
@@ -9031,6 +9042,16 @@
           "url": "https://immigration.gov.np/eta-visa-nepal",
           "label": "Department of Immigration, restrictions on visa on arrival",
           "note": "The twelve nationalities that cannot obtain a visa on arrival."
+        },
+        {
+          "key": "np-cn",
+          "url": "https://cn.nepalembassy.gov.np/pages/visa/",
+          "label": "Embassy of Nepal in Beijing, visa"
+        },
+        {
+          "key": "np-treaty",
+          "url": "https://mea.gov.in/bilateral-documents.htm?dtl/6295/Treaty+of+Peace+and+Friendship",
+          "label": "Ministry of External Affairs of India, Treaty of Peace and Friendship"
         }
       ],
       "fallback": {
@@ -9080,10 +9101,10 @@
         },
         "China": {
           "category": "exempt",
-          "label": "Gratis visa, 30 days",
-          "days": 30,
+          "label": "Gratis tourist visa",
+          "days": null,
           "extension": null,
-          "note": "Chinese nationals receive a free visa, not a paid one, with the length set at the checkpoint. The fee table on the same page charges everyone else, so do not budget for it and do not assume it is unlimited.",
+          "note": "Chinese nationals need a tourist visa for Nepal but pay no fee for it. The free tourist visa covers up to one hundred and fifty days in total per visa year, from 1 January to 31 December. Tourist visas are issued for fifteen, thirty or ninety days; check the length of the visa you receive.",
           "sourceKey": "np-doi",
           "passportCode": "cn"
         },
@@ -9119,8 +9140,8 @@
           "label": "No visa needed (Indian citizen)",
           "days": null,
           "extension": null,
-          "note": "Indian citizens do not need a visa to enter, live or work in Nepal. The 1950 Treaty of Peace and Friendship gives free movement and the right to reside, so this is not a visa free visit, it is an open border. Carry a passport or an election card. Everything else on this site about permits still applies if you want to work formally.",
-          "sourceKey": "np-doi",
+          "note": "Indian citizens do not need a visa to enter Nepal. Article 7 of the 1950 Treaty of Peace and Friendship gives Indians and Nepalis reciprocal privileges in residence, movement and participation in trade and commerce. Carry a passport or a voter card. Nepal's Labour Act requires foreign workers to obtain a work permit, except where a treaty or agreement with Nepal removes that requirement.",
+          "sourceKey": "np-eta",
           "passportCode": "in"
         },
         "Iraq": {
@@ -12477,13 +12498,18 @@
     {
       "key": "turkey",
       "label": "Turkey",
-      "checked": "2026-10-30",
+      "checked": "2026-12-30",
       "sources": [
         {
           "key": "tr-mfa",
           "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
           "label": "Ministry of Foreign Affairs, visa information for foreigners, country by country",
           "note": "Read in full on 30 October 2026. One entry per country, covering ordinary and official passports separately."
+        },
+        {
+          "key": "tr-mfa-tr",
+          "url": "https://www.mfa.gov.tr/yabancilarin-tabi-oldugu-vize-rejimi.tr.mfa",
+          "label": "Ministry of Foreign Affairs, visa regime for foreigners (Turkish)"
         },
         {
           "key": "tr-evisa",
@@ -12505,8 +12531,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "af"
         },
         "Albania": {
@@ -12523,7 +12549,7 @@
           "label": "Visa free by age, otherwise visa",
           "days": 90,
           "extension": null,
-          "note": "This one depends on your date of birth. Algeria and Iraq exempt ordinary passport holders under fifteen and over fifty, Libya under sixteen and over forty five, for ninety days in any one hundred and eighty. In the middle band you need a visa, and the e-Visa opens only with a valid US, UK, Irish or Schengen visa or residence permit. Bring proof of age.",
+          "note": "This depends on your date of birth. For up to ninety days in any one hundred and eighty, Turkey exempts Algerian and Iraqi ordinary passport holders who are under fifteen or over fifty, and Libyan ordinary passport holders who are under sixteen or over forty five. Algerian and Iraqi nationals aged fifteen to fifty, and Libyan nationals aged sixteen to forty five, need a visa and can get a single entry e-Visa for up to thirty days only with a valid US, UK, Irish or Schengen visa or residence permit. For Algerian nationals, this e-Visa is available only at ages fifteen to eighteen and thirty five to fifty. Bring proof of age.",
           "sourceKey": "tr-mfa",
           "passportCode": "dz"
         },
@@ -12622,8 +12648,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "bd"
         },
         "Barbados": {
@@ -12784,8 +12810,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "cv"
         },
         "Central African Republic": {
@@ -12964,8 +12990,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "eg"
         },
         "El Salvador": {
@@ -12982,8 +13008,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "gq"
         },
         "Eritrea": {
@@ -13198,8 +13224,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "in"
         },
         "Indonesia": {
@@ -13225,7 +13251,7 @@
           "label": "Visa free by age, otherwise visa",
           "days": 90,
           "extension": null,
-          "note": "This one depends on your date of birth. Algeria and Iraq exempt ordinary passport holders under fifteen and over fifty, Libya under sixteen and over forty five, for ninety days in any one hundred and eighty. In the middle band you need a visa, and the e-Visa opens only with a valid US, UK, Irish or Schengen visa or residence permit. Bring proof of age.",
+          "note": "This depends on your date of birth. For up to ninety days in any one hundred and eighty, Turkey exempts Algerian and Iraqi ordinary passport holders who are under fifteen or over fifty, and Libyan ordinary passport holders who are under sixteen or over forty five. Algerian and Iraqi nationals aged fifteen to fifty, and Libyan nationals aged sixteen to forty five, need a visa and can get a single entry e-Visa for up to thirty days only with a valid US, UK, Irish or Schengen visa or residence permit. For Algerian nationals, this e-Visa is available only at ages fifteen to eighteen and thirty five to fifty. Bring proof of age.",
           "sourceKey": "tr-mfa",
           "passportCode": "iq"
         },
@@ -13387,7 +13413,7 @@
           "label": "Visa free by age, otherwise visa",
           "days": 90,
           "extension": null,
-          "note": "This one depends on your date of birth. Algeria and Iraq exempt ordinary passport holders under fifteen and over fifty, Libya under sixteen and over forty five, for ninety days in any one hundred and eighty. In the middle band you need a visa, and the e-Visa opens only with a valid US, UK, Irish or Schengen visa or residence permit. Bring proof of age.",
+          "note": "This depends on your date of birth. For up to ninety days in any one hundred and eighty, Turkey exempts Algerian and Iraqi ordinary passport holders who are under fifteen or over fifty, and Libyan ordinary passport holders who are under sixteen or over forty five. Algerian and Iraqi nationals aged fifteen to fifty, and Libyan nationals aged sixteen to forty five, need a visa and can get a single entry e-Visa for up to thirty days only with a valid US, UK, Irish or Schengen visa or residence permit. For Algerian nationals, this e-Visa is available only at ages fifteen to eighteen and thirty five to fifty. Bring proof of age.",
           "sourceKey": "tr-mfa",
           "passportCode": "ly"
         },
@@ -13612,8 +13638,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "np"
         },
         "Netherlands": {
@@ -13702,8 +13728,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "pk"
         },
         "Palau": {
@@ -13720,8 +13746,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "ps"
         },
         "Panama": {
@@ -13765,8 +13791,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "ph"
         },
         "Poland": {
@@ -13864,8 +13890,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "sn"
         },
         "Serbia": {
@@ -13981,8 +14007,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "lk"
         },
         "St. Kitts & Nevis": {
@@ -14260,8 +14286,8 @@
           "label": "e-Visa, holding a US, UK, Schengen or Irish visa",
           "days": 30,
           "extension": null,
-          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is single entry and valid one month. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
-          "sourceKey": "tr-evisa",
+          "note": "Ordinary passport holders need a visa, and the e-Visa route only opens if you hold a valid visa or residence permit from the United States, the United Kingdom, Ireland or a Schengen state. It is a single entry e-Visa that allows a stay of up to thirty days. Without that document you must apply at a Turkish mission, allow weeks, and do not buy a flight first.",
+          "sourceKey": "tr-mfa",
           "passportCode": "ye"
         },
         "Zambia": {

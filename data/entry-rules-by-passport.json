@@ -9100,11 +9100,11 @@
           "passportCode": "cm"
         },
         "China": {
-          "category": "exempt",
+          "category": "voa",
           "label": "Gratis tourist visa",
-          "days": null,
+          "days": 90,
           "extension": null,
-          "note": "Chinese nationals need a tourist visa for Nepal but pay no fee for it. The free tourist visa covers up to one hundred and fifty days in total per visa year, from 1 January to 31 December. Tourist visas are issued for fifteen, thirty or ninety days; check the length of the visa you receive.",
+          "note": "Chinese nationals need a tourist visa for Nepal but pay no fee for it. The free tourist visa covers up to one hundred and fifty days in total per visa year, from 1 January to 31 December. Tourist visas are issued for fifteen, thirty or ninety days; ninety days is the longest single tourist visa. Check the length of the visa you receive.",
           "sourceKey": "np-doi",
           "passportCode": "cn"
         },

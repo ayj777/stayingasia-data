@@ -5637,7 +5637,7 @@
     {
       "key": "philippines",
       "label": "Philippines",
-      "checked": "2026-10-23",
+      "checked": "2027-01-01",
       "sources": [
         {
           "key": "ph-evisa",
@@ -5648,6 +5648,12 @@
           "key": "ph-bi",
           "url": "https://immigration.gov.ph/",
           "label": "Bureau of Immigration"
+        },
+        {
+          "key": "ph-dfa-cn",
+          "url": "https://dfa.gov.ph/14-day-visa-free-entry-privilege-for-chinese-nationals-extended-for-one-year/",
+          "label": "Department of Foreign Affairs, 14-day visa-free entry for Chinese nationals",
+          "note": "Statement dated 23 November 2026"
         }
       ],
       "fallback": {
@@ -5901,6 +5907,15 @@
           "note": "Thirty days visa free on arrival, with a passport valid six months beyond the stay and a return or onward ticket. Extensions are applied for at the Bureau of Immigration.",
           "sourceKey": "ph-evisa",
           "passportCode": "cl"
+        },
+        "China": {
+          "category": "visa-required",
+          "label": "Visa required",
+          "days": null,
+          "extension": null,
+          "note": "The 14-day visa-free entry privilege for Chinese nationals runs from 16 January 2027 until 15 January 2028, subject to existing safeguards. Stay not exceeding 14 days, exclusively for tourism or business. Non-extendible and non-convertible to any other Philippine visa category. Passport valid for at least 6 months beyond the intended stay, confirmed hotel accommodation or booking, and a return or onward ticket. Entry through Ninoy Aquino International Airport (NAIA) in Metro Manila and Mactan-Cebu International Airport (MCIA) in Cebu only. eTravel registration required, and no derogatory records with the Bureau of Immigration. Admission remains subject to BI inspection. Chinese nationals transiting and intending to enter en route to a third destination must obtain the appropriate Philippine transit visa.",
+          "sourceKey": "ph-dfa-cn",
+          "passportCode": "cn"
         },
         "Colombia": {
           "category": "exempt",

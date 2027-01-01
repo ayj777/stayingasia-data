@@ -1467,7 +1467,7 @@
     {
       "key": "malaysia",
       "label": "Malaysia",
-      "checked": "2026-12-30",
+      "checked": "2027-01-01",
       "sources": [
         {
           "key": "my-immi",
@@ -1483,6 +1483,12 @@
           "key": "my-hc-india",
           "url": "https://www.kln.gov.my/web/ind_new-delhi/requirement_foreigner",
           "label": "High Commission of Malaysia in New Delhi, entry requirements"
+        },
+        {
+          "key": "my-mdac",
+          "url": "https://www.imi.gov.my/index.php/en/pengumuman/whats-new-in-mdac/",
+          "label": "Immigration Department, Malaysia Digital Arrival Card",
+          "note": "From 1 January 2027, all foreign travellers entering Malaysia must complete the Malaysia Digital Arrival Card (MDAC) within three days before arrival. Submit it through the MyNIISe Mobile Application (recommended) or the NIISe Portal at https://imigresen-online.imi.gov.my/mdac/main. Holders of diplomatic and official passports, Malaysian permanent residents and holders of long-term passes are not required to fill travel information. Holders of a Brunei General Certificate of Identity, users of the Brunei-Malaysia Frequent Traveller Facility, holders of a Thailand Border Pass and holders of an Indonesia Cross Border Pass (PLB) are not required to submit MDAC. Singapore passport holders are not listed in either exemption."
         }
       ],
       "fallback": {
